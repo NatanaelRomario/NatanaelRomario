@@ -17,6 +17,12 @@ Profissional de Telecomunicações e Infraestrutura de Redes com cerca de 10 ano
 
 ---
 
+### ⚡ Projetos Próprios em Destaque
+- **[net-health-monitor](https://github.com/NatanaelRomario/net-health-monitor)** — CLI em Python (stdlib) para diagnóstico ativo e monitoramento concorrente de redes (ICMP, portas TCP críticas BGP/SSH/DNS/WinBox, SLA e relatórios JSON/CSV).
+- **[multivendor-config-backup](https://github.com/NatanaelRomario/multivendor-config-backup)** — Automação de backup versionado, detecção de *config drift* (`difflib`) e auditoria de segurança multi-vendor para **Cisco IOS**, **Huawei VRP** e **MikroTik RouterOS**.
+
+---
+
 ### 🛠️ Stack & Competências
 
 **Redes & Telecomunicações**
